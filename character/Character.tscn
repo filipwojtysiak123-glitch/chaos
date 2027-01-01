@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://dxxrbfc2k2kbq"]
+
+[ext_resource type="Script" uid="uid://dhrwkpvex02eu" path="res://character/character_body_3d.gd" id="1_dpp5g"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_5dvwv"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_d211m"]
+albedo_color = Color(1, 0.14117648, 1, 1)
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_dpp5g"]
+material = SubResource("StandardMaterial3D_d211m")
+
+[sub_resource type="BoxMesh" id="BoxMesh_5dvwv"]
+size = Vector3(0.61938477, 0.3010254, 0.48828125)
+
+[node name="Character" type="Node3D" unique_id=946919609]
+
+[node name="CharacterBody3D" type="CharacterBody3D" parent="." unique_id=1968006192]
+script = ExtResource("1_dpp5g")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CharacterBody3D" unique_id=919168281]
+shape = SubResource("CapsuleShape3D_5dvwv")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="CharacterBody3D" unique_id=1429049478]
+mesh = SubResource("CapsuleMesh_dpp5g")
+
+[node name="Neck" type="Node3D" parent="CharacterBody3D" unique_id=770303031]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.007016003, 0.5571629, -0.28172833)
+
+[node name="Camera3D" type="Camera3D" parent="CharacterBody3D/Neck" unique_id=1532570383]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="CharacterBody3D/Neck" unique_id=1791604023]
+mesh = SubResource("BoxMesh_5dvwv")
