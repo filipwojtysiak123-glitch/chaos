@@ -20,4 +20,5 @@ At the beginning of each round, choose 1 of 3 random cards that grant new abilit
 - Additional game modes
 - Online leaderboards and multiplayer (possibly)
 
-**Status:** Early Development
+**Status:** Early Development.
+Please keep in mind that Project Chaos is still in early development. Not all features have been implemented yet, so please be patient as development continues. Thank you for your support!
