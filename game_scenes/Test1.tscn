@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://uyrlgihwn10m"]
 
-[ext_resource type="PackedScene" uid="uid://dxxrbfc2k2kbq" path="res://character/Character.tscn" id="1_4goku"]
+[ext_resource type="PackedScene" uid="uid://dxxrbfc2k2kbq" path="res://player/player_scene/Player.tscn" id="1_4goku"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dpp5g"]
 albedo_color = Color(0, 0.62352943, 0.40784314, 1)
@@ -12,7 +12,7 @@ size = Vector3(1, 1, 1.6728516)
 [sub_resource type="BoxShape3D" id="BoxShape3D_mkapu"]
 size = Vector3(1.0020752, 0.6307373, 1.6582031)
 
-[node name="Test1" type="Node3D" unique_id=979761228]
+[node name="TestGround" type="Node3D" unique_id=979761228]
 
 [node name="Character" parent="." unique_id=946919609 instance=ExtResource("1_4goku")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6226571, 0)

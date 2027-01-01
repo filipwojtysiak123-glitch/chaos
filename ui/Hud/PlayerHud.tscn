@@ -1,0 +1,105 @@
+[gd_scene format=3 uid="uid://cqugm33yjnync"]
+
+[node name="HudUi" type="Control" unique_id=843998366]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HpBar" type="ProgressBar" parent="." unique_id=408606877]
+layout_mode = 0
+offset_left = 627.0
+offset_top = 548.0
+offset_right = 1104.0
+offset_bottom = 617.0
+
+[node name="AmmoCounter" type="Label" parent="." unique_id=547211230]
+layout_mode = 0
+offset_left = 503.0
+offset_top = 520.0
+offset_right = 554.0
+offset_bottom = 543.0
+text = "Ammo"
+
+[node name="Weapon1" type="ColorRect" parent="." unique_id=710023513]
+layout_mode = 0
+offset_left = 25.0
+offset_top = 519.0
+offset_right = 141.0
+offset_bottom = 615.0
+
+[node name="Weapon2" type="ColorRect" parent="." unique_id=863449017]
+layout_mode = 0
+offset_left = 168.0
+offset_top = 518.0
+offset_right = 284.0
+offset_bottom = 614.0
+
+[node name="Weapon3" type="ColorRect" parent="." unique_id=1890587742]
+layout_mode = 0
+offset_left = 316.0
+offset_top = 517.0
+offset_right = 432.0
+offset_bottom = 613.0
+
+[node name="Item1" type="ColorRect" parent="." unique_id=1059857526]
+layout_mode = 0
+offset_left = 69.0
+offset_top = 431.0
+offset_right = 150.0
+offset_bottom = 508.0
+
+[node name="Item2" type="ColorRect" parent="." unique_id=371646953]
+layout_mode = 0
+offset_left = 183.0
+offset_top = 426.0
+offset_right = 264.0
+offset_bottom = 503.0
+
+[node name="Item3" type="ColorRect" parent="." unique_id=1084305520]
+layout_mode = 0
+offset_left = 284.0
+offset_top = 426.0
+offset_right = 365.0
+offset_bottom = 503.0
+
+[node name="QuestPlaceHolder" type="ColorRect" parent="." unique_id=891410445]
+layout_mode = 0
+offset_left = -86.0
+offset_top = 212.0
+offset_right = 200.0
+offset_bottom = 395.0
+
+[node name="CardPlaceHolder" type="ColorRect" parent="." unique_id=1986875647]
+layout_mode = 0
+offset_left = 1042.0
+offset_top = 133.0
+offset_right = 1123.0
+offset_bottom = 210.0
+color = Color(0.5689727, 0.56897277, 0.5689727, 1)
+
+[node name="RoundCounter" type="Label" parent="." unique_id=663265156]
+layout_mode = 0
+offset_left = 1026.0
+offset_top = 33.0
+offset_right = 1077.0
+offset_bottom = 56.0
+text = "Round"
+
+[node name="CardNumber" type="Label" parent="." unique_id=1969459152]
+layout_mode = 0
+offset_left = 1000.0
+offset_top = 188.0
+offset_right = 1097.0
+offset_bottom = 211.0
+text = "card number"
+
+[node name="RunTimer" type="Label" parent="." unique_id=1097637891]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 32.0
+offset_right = 113.0
+offset_bottom = 55.0
+text = "run timer"

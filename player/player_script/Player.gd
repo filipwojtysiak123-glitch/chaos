@@ -1,10 +1,18 @@
 extends CharacterBody3D
 
-
 var speed = 5.0
-const JUMP_VELOCITY = 4.5
-var loc1 =  3.0
+var jump_velocity = 4.5
+var friction =  3.0
+var sensativity = 0.003
 
+func _ready():
+	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
+
+func _unhandled_input(event):
+	if event is InputEventMouseMotion:
+		rotation.y -= event.relative.x * sensativity
+		
+		$Neck.rotation.x -= event.relative.y * sensativity
 
 func _physics_process(delta: float) -> void:
 	# Add the gravity.
@@ -13,7 +21,7 @@ func _physics_process(delta: float) -> void:
 
 	# Handle jump.
 	if Input.is_action_just_pressed("ui_space") and is_on_floor():
-		velocity.y = JUMP_VELOCITY
+		velocity.y = jump_velocity
 
 	# Get the input direction and handle the movement/deceleration.
 
@@ -23,7 +31,7 @@ func _physics_process(delta: float) -> void:
 		velocity.x = direction.x * speed
 		velocity.z = direction.z * speed
 	else:
-		velocity.x = move_toward(velocity.x, 0, speed * loc1 * delta)
-		velocity.z = move_toward(velocity.z, 0, speed * loc1 * delta)
+		velocity.x = move_toward(velocity.x, 0, speed * friction * delta)
+		velocity.z = move_toward(velocity.z, 0, speed * friction * delta)
 
 	move_and_slide()
