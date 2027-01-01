@@ -1,6 +1,7 @@
-[gd_scene format=3 uid="uid://cqugm33yjnync"]
+[gd_scene format=3 uid="uid://d06grcjgo0aqk"]
 
 [node name="HudUi" type="Control" unique_id=843998366]
+oversampling_with_scale = 2
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
